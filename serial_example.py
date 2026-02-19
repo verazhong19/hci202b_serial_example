@@ -11,6 +11,6 @@ while True:
     if line == 'button pressed':
         print('Button was pressed! Running the script...')
         #replace 'sea_lion.py' with the path to the script you want to run
-        runpy.run_path('take_picture.py')
+        runpy.run_path('sea_lion.py')
         print('Script execution completed.')
         break
